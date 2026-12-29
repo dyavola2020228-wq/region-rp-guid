@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11111b">
+<title>REGION RP WIKI — Балтийский №2</title>
+<style>
+:root{--bg:#0b0c12;--panel:#131521;--panel2:#191d2b;--line:#292d40;--text:#eef0fa;--muted:#a3a8bd;--accent:#a78bfa;--accent2:#7c5ce7;--green:#63d6a2;--yellow:#f4c66a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#29204a 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:#c4b5fd;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1220px;margin:auto;padding:28px 20px 70px}
+header{padding:28px 0 24px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.16em;font-size:12px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:10px 0}.sub{color:var(--muted);max-width:760px}
+.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.pill{border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--muted);font-size:12px}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:24px;margin-top:24px}.side{position:sticky;top:15px;align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.side strong{display:block;margin-bottom:10px}.navbtn{display:block;width:100%;text-align:left;background:transparent;border:0;color:var(--muted);padding:9px 10px;border-radius:9px;cursor:pointer;font:inherit}.navbtn:hover,.navbtn.active{background:#28223e;color:#fff}
+main{min-width:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:230px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 15px;font:inherit;outline:none}.search:focus{border-color:var(--accent)}
+.count{color:var(--muted);font-size:13px;align-self:center}.notice{background:#19172a;border:1px solid #42376a;border-radius:13px;padding:14px 16px;margin-bottom:18px;color:#d9d2f7}
+.section-title{font-size:20px;margin:24px 0 12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{background:linear-gradient(145deg,var(--panel),#10121c);border:1px solid var(--line);border-radius:15px;padding:17px;display:flex;flex-direction:column;min-height:180px}
+.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0 0 13px;color:var(--muted);font-size:14px}.card .bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.status{font-size:11px;padding:4px 8px;border-radius:999px;background:#183127;color:var(--green);white-space:nowrap}.status.check{background:#392f1a;color:var(--yellow)}.status.pending{background:#25283a;color:#b9c0d8}
+.open{font-weight:700;font-size:13px}.empty{display:none;padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+footer{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static}.cards{grid-template-columns:1fr}.wrap{padding:18px 14px 50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="eyebrow">COMMUNITY KNOWLEDGE BASE</div>
+<h1>REGION RP WIKI</h1>
+<div class="sub">Справочник правил и документов проекта REGION RP. Основной фокус — сервер №2 «Балтийский». Оригинальные формулировки и актуальные редакции всегда проверяйте на официальном форуме.</div>
+<div class="meta"><span class="pill">Сервер №2 · Балтийский</span><span class="pill">Версия базы: 0.1 · стартовая сборка</span><span class="pill">Проверено: 29.12.2026</span></div>
+</header>
+<div class="layout">
+<aside class="side">
+<strong>Разделы</strong>
+<button class="navbtn active" data-filter="all">Все материалы</button>
+<button class="navbtn" data-filter="general">Общие правила</button>
+<button class="navbtn" data-filter="community">Семьи и сообщество</button>
+<button class="navbtn" data-filter="management">Управление и администрация</button>
+<button class="navbtn" data-filter="server">Балтийский №2</button>
+<button class="navbtn" data-filter="pending">В разработке</button>
+</aside>
+<main>
+<div class="toolbar">
+<input id="search" class="search" type="search" placeholder="Поиск по названию, пункту или ключевому слову…">
+<div class="count" id="count"></div>
+</div>
+<div class="notice"><b>Важно.</b> Это первая рабочая сборка каталога, а не заявление о том, что вся база уже перенесена. Краткие описания — навигационные подсказки, они не заменяют полный текст регламента. Если краткое описание расходится с форумом, действует первоисточник.</div>
+<h2 class="section-title">Официальные документы</h2>
+<div class="cards" id="cards">
+<article class="card" data-cat="general" data-search="общие правила проекта санкции наказания аккаунт чат rp процесс dm db nonrp pg mg nlr жалобы доказательства">
+<h3>Общие правила проекта</h3><p>Базовые требования ко всем игрокам: аккаунты, поведение, общение, RP-процесс, отыгровки, рассмотрение нарушений и доказательства. Серверное время указано как MSK (UTC+3).</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/obshchiye-pravila.78/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="community" data-search="правила семейных организаций семья участники лидер имущество название состав деятельность">
+<h3>Правила семейных организаций</h3><p>Дополнительные требования к участникам и руководству семей. Регламент дополняет общие правила проекта; опубликованная редакция имеет обновление от 24.11.2026.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-semeinykh-organizatsii.109/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="general" data-search="игровое имущество покупки продажа обмен аккаунт виртуальная валюта бизнес налоги">
+<h3>Правила об игровом имуществе</h3><p>Порядок обращения с виртуальным имуществом и валютой, ограничения на сделки вне игровых правил, ответственность за имущество и бизнесы.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-ob-igrovom-imushchestve.79/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="management" data-search="правила проверки стороннее по читхантер проверка администрация права игрока">
+<h3>Правила проверки на стороннее ПО</h3><p>Описывает полномочия уполномоченных представителей проекта, допустимые площадки и общие требования к корректному проведению проверки.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-proverki-na-storonneye-po.85/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="management" data-search="правила лидеров фракций руководство организации срок заместители обязанности">
+<h3>Правила для лидеров фракций</h3><p>Требования к руководителям организаций, срокам полномочий, управлению составом и ответственности лидера.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-dlya-liderov-fraktsii.80/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="management" data-search="правила обязанности администрации администратор регламент наказания полномочия">
+<h3>Правила и обязанности администрации</h3><p>Внутренний регламент работы администрации: обязанности, ограничения, рассмотрение спорных и нестандартных ситуаций.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-i-obyazannosti-administratsii.40/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="community" data-search="правила форума аккаунт сообщения публикации жалобы модерация разделы">
+<h3>Правила форума</h3><p>Требования к пользователям форума, аккаунтам, публикациям и локальным правилам отдельных разделов.</p><div class="bottom"><span class="status">Опубликовано на форуме</span><a class="open" href="https://forum.regionrp.com/threads/pravila-foruma.22/" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+</article>
+<article class="card" data-cat="server" data-search="балтийский сервер 2 законодательная база правительство мвд гибдд цгб сми вооруженные силы прокуратура следственный комитет суд">
+<h3>Каталог сервера №2 «Балтийский»</h3><p>Структура локального раздела: правительство, ведомства, законодательная база, прокуратура, следственный комитет, суды и обращения граждан.</p><div class="bottom"><span class="status check">Требует разбора документов</span><a class="open" href="https://forum.regionrp.com/categories/server-no2-baltiiskii.114/" target="_blank" rel="noopener">Открыть раздел ↗</a></div>
+</article>
+<article class="card" data-cat="pending" data-search="дополнительные игровые регламенты специальные режимы события мероприятия">
+<h3>Дополнительные игровые регламенты</h3><p>Отдельные положения по игровым режимам и мероприятиям пока не перенесены. В этой версии они не пересказываются и не выдаются за проверенную инструкцию.</p><div class="bottom"><span class="status pending">Требует отдельной проверки</span><span class="open">Не опубликовано</span></div>
+</article>
+<article class="card" data-cat="pending" data-search="законодательная база конституция уголовный кодекс административный кодекс пдд трудовой кодекс">
+<h3>Законодательная база Балтийского</h3><p>Нужно отдельно проверить и перенести действующие редакции кодексов и законов. Пока не публикуется как готовый раздел.</p><div class="bottom"><span class="status pending">В разработке</span><a class="open" href="https://forum.regionrp.com/categories/server-no2-baltiiskii.114/" target="_blank" rel="noopener">Источник раздела ↗</a></div>
+</article>
+<article class="card" data-cat="pending" data-search="государственные организации министерства правительство мвд гибдд цгб сми армия прокуратура суд ск регламенты">
+<h3>Государственные организации</h3><p>В работе: документы ведомств и локальные регламенты. Материалы сервера №1 «Невский» не будут смешиваться с документами «Балтийского».</p><div class="bottom"><span class="status pending">В разработке</span><a class="open" href="https://forum.regionrp.com/categories/server-no2-baltiiskii.114/" target="_blank" rel="noopener">Источник раздела ↗</a></div>
+</article>
+<article class="card" data-cat="pending" data-search="жалобы заявления обжалование наказаний игроки администрация лидеры разблокировка">
+<h3>Жалобы и заявления</h3><p>Будут добавлены инструкции подачи, требования к доказательствам и ссылки на нужные подразделы. Архивы решений не будут выдаваться за правила.</p><div class="bottom"><span class="status pending">В разработке</span><a class="open" href="https://forum.regionrp.com/categories/server-no2-baltiiskii.114/" target="_blank" rel="noopener">Источник раздела ↗</a></div>
+</article>
+<article class="card" data-cat="pending" data-search="rp биографии ситуации политические партии заявления хелпер лидер">
+<h3>RP-разделы и заявки</h3><p>Каталог RP-ситуаций, биографий, политических партий и заявок. Каждая запись будет помечаться по типу: правило, форма, заявка или архив.</p><div class="bottom"><span class="status pending">В разработке</span><a class="open" href="https://forum.regionrp.com/categories/server-no2-baltiiskii.114/" target="_blank" rel="noopener">Источник раздела ↗</a></div>
+</article>
+</div>
+<div class="empty" id="empty">Ничего не найдено. Попробуй другое слово или номер пункта.</div>
+<footer>
+<b>Как пользоваться базой:</b> ищи по ключевым словам или номеру пункта; для точной формулировки переходи в оригинальную тему. Дата проверки каталога: 29.12.2026. Сайт не является официальным ресурсом REGION RP и не заменяет форум или внутриигровой свод законов.
+</footer>
+</main>
+</div>
+</div>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.card')], count=document.getElementById('count'), empty=document.getElementById('empty'), buttons=[...document.querySelectorAll('.navbtn')];
+let filter='all';
+function render(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const okCat=filter==='all'||c.dataset.cat===filter;const okText=!q||(c.innerText+' '+c.dataset.search).toLowerCase().includes(q);c.style.display=okCat&&okText?'flex':'none';if(okCat&&okText)n++});count.textContent=`Материалов: ${n}`;empty.style.display=n?'none':'block'}
+search.addEventListener('input',render);buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));render()}));render();
+</script>
+</body></html>
